@@ -1,0 +1,65 @@
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+#equipo {
+    background-color: #6a1b9a; 
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 0;
+    border-radius: 4px;
+}
+
+#equipo-imagen {
+    display: block;
+    width: 150px;
+    height: auto;
+    
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#entrenador {
+    color: #6a1b9a;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#jugadores {
+    width: 90%;
+    max-width: 600px;
+    
+    border-collapse: collapse;
+    
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    background-color: white;
+}
+
+#jugadores th {
+    background-color: #6a1b9a; /* Morado */
+    color: white;
+    font-weight: bold;
+}
+
+#jugadores th, 
+#jugadores td {
+    border: 1px solid #333; 
+    padding: 10px;          
+    text-align: center;   
+}
+
+#jugadores tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
